@@ -42,7 +42,7 @@ section{padding:clamp(64px,10vw,120px) 0}
 .ust{display:grid;gap:14px;margin-bottom:36px}
 .ust p{color:var(--soluk);max-width:58ch}
 .koyu{background:var(--koyu)}
-.giris{display:grid;max-width:760px;align-items:start}
+.giris{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:clamp(32px,6vw,90px);align-items:start}
 ol{list-style:none;counter-reset:a;padding:0;margin:0}
 ol li{counter-increment:a;display:grid;grid-template-columns:52px 1fr;padding:18px 0;border-top:2px solid var(--cizgi)}
 ol li::before{content:counter(a);font:400 44px/1 "Jersey 10",sans-serif;color:var(--altin)}
@@ -123,6 +123,7 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 </ol>
 <p class="not">Kimse yokken sunucu uyur. İlk giren olursan açılması bir dakika kadar sürebilir, tekrar dene.</p>
 </div>
+<video controls playsinline preload="none" poster="tanitim.jpg" src="tanitim.mp4" aria-label="Keros SMP tanıtım videosu, Türkçe seslendirmeli"></video>
 </div></section>
 
 <section class="koyu" id="bosslar"><div class="w">
