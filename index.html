@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Keros SMP</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:search" content="Keros SMP Minecraft Java sunucusu tanıtım sitesi: IP, sürüm, giriş, bosslar, silahlar, zırhlar, kasalar, komutlar">
+<meta name="description" content="Keros SMP: özel bosslu, Türkçe Minecraft Java sunucusu. IP: keros.mcserv.world">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Jersey 10";src:url(jersey.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Jersey 10";src:url(jersey-ext.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+:root{color-scheme:dark;--gece:#150d20;--koyu:#0d0a16;--tas:#26222e;--lacivert:#1e2234;--altin:#ffc84a;--gul:#ff8fa8;--yazi:#f3ebf5;--soluk:#bfb2c9;--cizgi:#463852}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px;background:var(--gece)}
+body{margin:0;background:var(--gece);color:var(--yazi);font:400 17px/1.6 Rubik,system-ui,sans-serif}
+img,video{display:block;max-width:100%}
+h1,h2,h3{font-family:"Jersey 10",Rubik,sans-serif;font-weight:400;line-height:.95;margin:0;text-wrap:balance}
+h2{font-size:clamp(44px,8vw,80px)}
+h3{font-size:32px}
+p{margin:0}
+a{color:var(--altin)}
+:focus-visible{outline:3px solid var(--altin);outline-offset:3px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--koyu);border-bottom:2px solid var(--cizgi)}
+nav .w{display:flex;align-items:center;gap:22px;min-height:56px}
+nav a{color:var(--yazi);text-decoration:none;padding:12px 0}
+nav a:hover{color:var(--altin)}
+nav .ad{font:400 28px/1 "Jersey 10",sans-serif;color:var(--altin);margin-right:auto;display:flex;gap:10px;align-items:center;white-space:nowrap}
+nav .ad img{width:32px;height:32px;image-rendering:pixelated}
+.kapak{position:relative;min-height:calc(100svh - 58px);display:flex;align-items:flex-start;background:#2a1537 url(gok.webp) center bottom/cover no-repeat;image-rendering:pixelated;overflow:hidden}
+.kapak .w{padding:clamp(44px,9vh,100px) 0 30svh;position:relative}
+.kapak h1{font-size:clamp(110px,min(26vw,29svh),270px);line-height:.68;color:var(--altin);text-shadow:0 .045em 0 #8a3b1f}
+.kapak p{font-size:clamp(19px,2.4vw,25px);line-height:1.4;max-width:32ch;margin:24px 0;text-shadow:0 2px 0 #1b0d26}
+.ip{display:inline-flex;flex-wrap:wrap;align-items:stretch;background:var(--koyu);border:3px solid var(--altin)}
+.ip code{font:500 clamp(17px,4.6vw,24px)/1.2 Rubik,sans-serif;padding:15px 18px;user-select:all}
+.ip button{font:700 17px Rubik,sans-serif;border:0;background:var(--altin);color:#2a1408;padding:14px 22px;min-height:52px;min-width:118px;cursor:pointer;flex:1}
+.ip button:hover{background:#ffd87c}
+.ip button:active{transform:translateY(2px)}
+.bilgi{margin-top:14px;font-weight:500;text-shadow:0 2px 0 #1b0d26}
+section{padding:clamp(64px,10vw,120px) 0}
+.ust{display:grid;gap:14px;margin-bottom:36px}
+.ust p{color:var(--soluk);max-width:58ch}
+.koyu{background:var(--koyu)}
+.giris{display:grid;max-width:760px;align-items:start}
+ol{list-style:none;counter-reset:a;padding:0;margin:0}
+ol li{counter-increment:a;display:grid;grid-template-columns:52px 1fr;padding:18px 0;border-top:2px solid var(--cizgi)}
+ol li::before{content:counter(a);font:400 44px/1 "Jersey 10",sans-serif;color:var(--altin)}
+ol b{display:block;font-size:19px}
+ol span{color:var(--soluk)}
+code{font-family:Rubik,sans-serif;font-weight:500;color:var(--yazi)}
+video{width:100%;aspect-ratio:608/1080;background:#000;border:3px solid var(--cizgi)}
+.not{margin-top:22px;color:var(--soluk)}
+.boss{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.boss figure,.ejder figure{margin:0}
+.boss img{width:100%;aspect-ratio:560/696;object-fit:cover}
+figcaption h3{margin:14px 0 6px}
+figcaption p{color:var(--soluk);font-size:16px;line-height:1.45}
+.ejder{display:grid;grid-template-columns:1.55fr 1fr;gap:12px;margin-top:44px}
+.ejder img{width:100%;height:clamp(260px,38vw,470px);object-fit:cover;object-position:50% 25%}
+.b h3{color:var(--b)}
+.tas{background:var(--tas)}.lac{background:var(--lacivert)}
+.yan{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.yan.ters img{order:2}
+dl{margin:0}
+dl div{padding:11px 0;border-top:2px solid #ffffff1c}
+dt{font-weight:700;color:var(--b,var(--altin))}
+dd{margin:0;color:#d2c8da}
+.kasa img{width:100%}
+.kasa ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);text-align:center;font:400 clamp(17px,2.4vw,30px)/1 "Jersey 10",sans-serif}
+.iki{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 60px}
+.iki h3{color:var(--altin);margin-bottom:6px}
+.iki>div{padding:22px 0;border-top:2px solid var(--cizgi)}
+.iki p{color:var(--soluk)}
+.rutbe{display:flex;flex-wrap:wrap;gap:6px 18px;font:400 34px/1.1 "Jersey 10",sans-serif;margin-top:4px}
+.rutbe span+span::before{content:"→";color:var(--soluk);margin-right:18px;font-family:Rubik,sans-serif;font-size:22px}
+.komut{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 60px}
+.komut div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:11px 0;border-top:2px solid var(--cizgi)}
+.komut dt{color:var(--altin)}
+.son{background:var(--altin);color:#2a1408;padding:clamp(56px,8vw,96px) 0}
+.son .w{display:grid;gap:22px;justify-items:start}
+.son .ip{border-color:#2a1408;color:var(--yazi)}
+.son .ip button{background:#fff0c9}
+.son p{max-width:52ch}
+.son a{color:#2a1408;font-weight:700;display:inline-block;padding:8px 0;margin-right:22px}
+.son :focus-visible{outline-color:#2a1408}
+footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
+@media(max-width:860px){
+ nav a:not(.ad):not(.kal){display:none}
+ .giris,.yan,.ejder,.iki,.komut{grid-template-columns:minmax(0,1fr)}
+ .yan.ters img{order:0}
+ .giris video{max-width:300px;margin-inline:auto}
+ .boss{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+ .boss figure:last-child{grid-column:1/-1}
+ .boss figure:last-child img{aspect-ratio:1/.95;object-position:50% 40%}
+ .ejder{gap:30px}
+}
+@media(max-width:480px){.komut div{grid-template-columns:128px 1fr}h3{font-size:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="w">
+<a class="ad" href="#ust"><img src="logo.png" alt="">Keros SMP</a>
+<a class="kal" href="#gir">Nasıl girilir</a><a href="#bosslar">Bosslar</a><a href="#esya">Eşyalar</a><a href="#komut">Komutlar</a>
+</div></nav>
+<main>
+<header class="kapak" id="ust"><div class="w">
+<h1>Keros<br>SMP</h1>
+<p>Altı özel boss, bir gizli canavar ve kendi silahlarımız olan Türkçe Minecraft sunucusu.</p>
+<div class="ip"><code>keros.mcserv.world</code><button type="button" data-kopya>IP'yi kopyala</button></div>
+<p class="bilgi" style="font-size:17px;margin:14px 0 0;max-width:none">Java 26.4.1 · Crackli girebilir · Ücretsiz</p>
+</div></header>
+
+<section id="gir"><div class="w giris">
+<div>
+<div class="ust"><h2>Bir dakikada gir</h2></div>
+<ol>
+<li><div><b>Sunucuyu ekle</b><span>Minecraft Java 26.4.1'i aç, Çok Oyunculu'ya gir ve <code>keros.mcserv.world</code> adresini ekle.</span></div></li>
+<li><div><b>Kayıt ol</b><span>İlk girişte <code>/kayit</code> ile kendine bir şifre koy. Başka yerde kullandığın şifreyi yazma.</span></div></li>
+<li><div><b>Lobiyi gez</b><span>Kasalar, dükkanlar ve yardımcılar orada. Kaybolursan <code>/spawn</code> yaz.</span></div></li>
+<li><div><b>Evini kur</b><span><code>/sethome ev</code> ile evini kaydet. Altın kürekle iki köşeye tıkla, arazini kimse bozamaz.</span></div></li>
+</ol>
+<p class="not">Kimse yokken sunucu uyur. İlk giren olursan açılması bir dakika kadar sürebilir, tekrar dene.</p>
+</div>
+</div></section>
+
+<section class="koyu" id="bosslar"><div class="w">
+<div class="ust"><h2>Önüne altı boss koyduk</h2><p>Hepsi bu sunucu için yapıldı. Kendi arenaları, kendi saldırıları ve kendi ödülleri var. <code>/boss</code> yaz ve seç.</p></div>
+<div class="boss">
+<figure class="b" style="--b:#6fe0ff"><img src="bekci.webp" alt="Taş zırhlı, çekiçli Zindan Bekçisi" loading="lazy"><figcaption><h3>Zindan Bekçisi</h3><p>Zindanın sonunda bekler.</p></figcaption></figure>
+<figure class="b" style="--b:#f1e6c4"><img src="kemik.webp" alt="Hayalet kılıçlı iskelet kral" loading="lazy"><figcaption><h3>Kemik Kral</h3><p>Hayalet kılıçlı iskelet. Ruh Tırpanı düşürür.</p></figcaption></figure>
+<figure class="b" style="--b:#c58bff"><img src="orumcek.webp" alt="Mor kristal sırtlı dev örümcek" loading="lazy"><figcaption><h3>Örümcek Ana</h3><p>Kristal sırtlı dev örümcek. Gölge Hançeri düşürür.</p></figcaption></figure>
+<figure class="b" style="--b:#ff9a4a"><img src="kul.webp" alt="Lavdan yapılmış, ateş baltalı dev" loading="lazy"><figcaption><h3>Kül Devi</h3><p>Lavdan bir dev. Ejder Nefesi düşürür.</p></figcaption></figure>
+<figure class="b" style="--b:#9adcff"><img src="buz.webp" alt="Buz kanatlı, asalı kraliçe" loading="lazy"><figcaption><h3>Buz Kraliçesi</h3><p>Buz kanatlı, asalı. Buz Kıran düşürür.</p></figcaption></figure>
+</div>
+<div class="ejder">
+<figure class="b" style="--b:#ff6a5a"><img src="ejderha.webp" alt="Kırmızı kanatlı kara Kıyamet Ejderhası" loading="lazy"><figcaption><h3>Kıyamet Ejderhası</h3><p>Son boss. Tek başına gelme, arkadaşını çağır.</p></figcaption></figure>
+<figure class="b" style="--b:#c79bff"><img src="canavar.webp" alt="Dallı boynuzlu, kafatası yüzlü kara gölge canavar" loading="lazy"><figcaption><h3>???</h3><p>Seni izliyor. Nasıl bulunacağını söylemeyiz.</p></figcaption></figure>
+</div>
+</div></section>
+
+<section class="tas" id="esya"><div class="w yan">
+<img src="silahlar.webp" alt="Keros SMP'nin özel silahları" loading="lazy">
+<div><div class="ust"><h2>Silahların gücü var</h2><p>Sağ tıkla, özel güç çalışsın. Demircide +10'a kadar yükselt.</p></div>
+<dl>
+<div style="--b:#ff9a4a"><dt>Ejder Nefesi</dt><dd>Önüne alev püskürtür</dd></div>
+<div style="--b:#9adcff"><dt>Buz Kıran</dt><dd>Çevrendekileri dondurur</dd></div>
+<div style="--b:#7fe8b4"><dt>Ruh Tırpanı</dt><dd>Dönerek biçer, can çalar</dd></div>
+<div style="--b:#e7a6ff"><dt>Gök Çekici</dt><dd>Baktığın yere yıldırım yağdırır</dd></div>
+<div style="--b:#c58bff"><dt>Gölge Hançeri</dt><dd>Hedefin arkasına ışınlar</dd></div>
+<div style="--b:#5fd39c"><dt>Fırtına Yayı</dt><dd>Tek çekişte patlayan üç ok atar</dd></div>
+</dl></div>
+</div></section>
+
+<section class="lac"><div class="w yan ters">
+<img src="zirhlar.webp" alt="Keros SMP'nin yedi özel zırh takımı" loading="lazy">
+<div><div class="ust"><h2>Takımı tamamla</h2><p>Dört parçayı birden giyince takımın gücü açılır.</p></div>
+<dl>
+<div style="--b:#ff9a4a"><dt>Ejder</dt><dd>Ateş yakmaz, havada süzülürsün</dd></div>
+<div style="--b:#9adcff"><dt>Buz</dt><dd>Sana vuran donar</dd></div>
+<div style="--b:#7fe8b4"><dt>Ruh</dt><dd>Vurdukça can çalarsın</dd></div>
+<div style="--b:#e7a6ff"><dt>Gök</dt><dd>Yüksek zıplar, düşünce hasar almazsın</dd></div>
+<div style="--b:#c58bff"><dt>Gölge</dt><dd>Çok hızlı koşarsın</dd></div>
+<div style="--b:#5fd39c"><dt>Fırtına</dt><dd>Okların %25 daha güçlü</dd></div>
+</dl></div>
+</div></section>
+
+<section class="tas"><div class="w kasa">
+<div class="ust"><h2>Anahtarın varsa aç</h2><p>Lobide beş kasa var. Anahtarı görevlerden, bosslardan ve oy vererek kazanırsın.</p></div>
+<img src="sandiklar.webp" alt="Beş kasa modeli" loading="lazy">
+</div></section>
+
+<section><div class="w">
+<div class="ust"><h2>Boss dışında ne var?</h2></div>
+<div class="iki">
+<div><h3>Düello</h3><p>Arkadaşına meydan oku. Eşyaların saklanır, maç bitince geri gelir.</p></div>
+<div><h3>Zindan</h3><p>Odaları temizle, sondaki Bekçi'yi yen, kasa anahtarını kap.</p></div>
+<div><h3>Market ve müzayede</h3><p>Topladığını sat, para kazan, başkalarının eşyasını al.</p></div>
+<div><h3>Günlük görevler</h3><p>Her gün yeni görev, para ve anahtar.</p></div>
+<div><h3>Arazi koruma</h3><p>Evini ve sandıklarını sen izin vermeden kimse açamaz.</p></div>
+<div><h3>Sesli sohbet</h3><p>Simple Voice Chat modu varsa yanındakiyle konuşursun. Mod şart değil.</p></div>
+</div>
+<div style="margin-top:40px"><h3 style="margin-bottom:6px">Rütbeler</h3><p style="color:var(--soluk);margin-bottom:12px">Her rütbenin kendi kiti var. Görevleri bitir, rütbe atla, daha iyi eşya al.</p><div class="rutbe"><span style="color:#d6a56c">Tahta</span><span style="color:#d5dbe6">Gümüş</span><span style="color:#c58bff">Gizemli</span><span style="color:#ffc84a">Efsanevi</span></div></div>
+</div></section>
+
+<section class="koyu" id="komut"><div class="w">
+<div class="ust"><h2>Bunları bil, yeter</h2></div>
+<dl class="komut">
+<div><dt>/yardim</dt><dd>Bütün komutlar</dd></div>
+<div><dt>/spawn</dt><dd>Lobiye dön</dd></div>
+<div><dt>/sethome ev</dt><dd>Evini kaydet</dd></div>
+<div><dt>/home ev</dt><dd>Evine ışınlan</dd></div>
+<div><dt>/boss</dt><dd>Boss seç</dd></div>
+<div><dt>/duello</dt><dd>Rakip seç</dd></div>
+<div><dt>/gorev</dt><dd>Görevlerin ve rütben</dd></div>
+<div><dt>/ayarlar</dt><dd>Gece görüşü ve diğer ayarlar</dd></div>
+<div><dt>/kit</dt><dd>Rütbene göre eşya al</dd></div>
+<div><dt>/oy</dt><dd>Oy ver, 1000 para ve anahtar al</dd></div>
+<div><dt>/tpa isim</dt><dd>Arkadaşına ışınlan</dd></div>
+</dl>
+</div></section>
+
+<section class="son"><div class="w">
+<h2>Cesaretin varsa gel</h2>
+<div class="ip"><code>keros.mcserv.world</code><button type="button" data-kopya>IP'yi kopyala</button></div>
+<p>Java 26.4.1 ile gir, crackli de olur.</p>
+<div><a href="https://www.youtube.com/@OSAMAPM" target="_blank" rel="noopener">YouTube kanalı</a><a href="https://minecraft-mp.com/server/368872/vote/" target="_blank" rel="noopener">Sunucuya oy ver</a></div>
+</div></section>
+</main>
+<footer><div class="w">Keros SMP bir oyuncu sunucusudur. Mojang veya Microsoft ile bağlantısı yoktur.</div></footer>
+<script>
+document.querySelectorAll('[data-kopya]').forEach(function(b){
+  b.addEventListener('click',async function(){
+    var ip='keros.mcserv.world',ok=false;
+    try{await navigator.clipboard.writeText(ip);ok=true}catch(e){
+      var t=document.createElement('textarea');t.value=ip;t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();
+      try{ok=document.execCommand('copy')}catch(_){}
+      t.remove();
+    }
+    b.textContent=ok?'Kopyalandı':'IP\'ye basılı tut';
+    setTimeout(function(){b.textContent="IP'yi kopyala"},2000);
+  });
+});
+</script>
+</body>
+</html>
