@@ -51,13 +51,6 @@ ol span{color:var(--soluk)}
 code{font-family:Rubik,sans-serif;font-weight:500;color:var(--yazi)}
 video{width:100%;aspect-ratio:608/1080;background:#000;border:3px solid var(--cizgi)}
 .not{margin-top:22px;color:var(--soluk)}
-.boss{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.boss figure,.ejder figure{margin:0}
-.boss img{width:100%;aspect-ratio:560/696;object-fit:cover}
-figcaption h3{margin:14px 0 6px}
-figcaption p{color:var(--soluk);font-size:16px;line-height:1.45}
-.ejder{display:grid;grid-template-columns:1.55fr 1fr;gap:12px;margin-top:44px}
-.ejder img{width:100%;height:clamp(260px,38vw,470px);object-fit:cover;object-position:50% 25%}
 .b h3{color:var(--b)}
 .tas{background:var(--tas)}.lac{background:var(--lacivert)}
 .yan{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
@@ -72,8 +65,6 @@ dd{margin:0;color:#d2c8da}
 .iki h3{color:var(--altin);margin-bottom:6px}
 .iki>div{padding:22px 0;border-top:2px solid var(--cizgi)}
 .iki p{color:var(--soluk)}
-.rutbe{display:flex;flex-wrap:wrap;gap:6px 18px;font:400 34px/1.1 "Jersey 10",sans-serif;margin-top:4px}
-.rutbe span+span::before{content:"→";color:var(--soluk);margin-right:18px;font-family:Rubik,sans-serif;font-size:22px}
 .komut{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 60px}
 .komut div{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:11px 0;border-top:2px solid var(--cizgi)}
 .komut dt{color:var(--altin)}
@@ -85,32 +76,87 @@ dd{margin:0;color:#d2c8da}
 .son a{color:#2a1408;font-weight:700;display:inline-block;padding:8px 0;margin-right:22px}
 .son :focus-visible{outline-color:#2a1408}
 footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
+.serit{background:var(--koyu);border-block:2px solid var(--cizgi);padding:22px 0}
+.serit .w{display:flex;flex-wrap:wrap;align-items:center;gap:10px 30px}
+.serit p{color:var(--soluk)}
+.serit b{color:var(--yazi);font-weight:700}
+.sayac{display:flex;gap:18px;font:400 44px/1 "Jersey 10",sans-serif;color:var(--altin);font-variant-numeric:tabular-nums;margin-right:auto}
+.sayac small{font:400 15px/1 Rubik,sans-serif;color:var(--soluk);margin-left:4px}
+.yol{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.yol .buyuk{width:100%;height:clamp(300px,44vw,540px);object-fit:cover;object-position:50% 25%}
+.yol h3{font-size:clamp(48px,6vw,72px);color:var(--b)}
+.yol .sira{color:var(--soluk);font-weight:500}
+.yol .soz{margin:14px 0 20px;font-size:19px;max-width:40ch}
+.sec{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:22px}
+.sec button{border:0;padding:0;background:none;color:var(--soluk);font:500 15px/1.25 Rubik,sans-serif;cursor:pointer;text-align:left}
+.sec img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 22%;border:3px solid var(--cizgi);margin-bottom:8px;filter:saturate(.75) brightness(.8)}
+.sec button:hover img{filter:none}
+.sec [aria-pressed=true]{color:var(--yazi)}
+.sec [aria-pressed=true] img{border-color:var(--altin);filter:none}
+.kale{background:#1a2416}
+.kale .ust p{color:#bccbb0}
+.kale img{width:100%}
+.kale .dort{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:34px}
+.kale .dort h3{color:#b9e08a;margin-bottom:6px}
+.kale .dort p{color:#bccbb0}
+.anahtar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.kutu{position:relative;height:330px;background:var(--koyu);border:3px solid var(--cizgi);overflow:hidden}
+.kutu img{position:absolute;image-rendering:pixelated;left:50%;top:50%;transition:transform .7s cubic-bezier(.5,0,.2,1),opacity .4s}
+.kutu .p0{transform:translate(-170px,-120px)}.kutu .p1{transform:translate(110px,-128px)}.kutu .p2{transform:translate(-175px,30px)}.kutu .p3{transform:translate(120px,24px)}
+.kutu .tam{opacity:0;transform:translate(-50%,-50%)}
+.kutu.bir .p0{transform:translate(-21px,-126px);opacity:0}.kutu.bir .p1{transform:translate(-27px,-54px);opacity:0}.kutu.bir .p2{transform:translate(-51px,18px);opacity:0}.kutu.bir .p3{transform:translate(0,18px);opacity:0}
+.kutu.bir .p0,.kutu.bir .p1,.kutu.bir .p2,.kutu.bir .p3{transition:transform .7s cubic-bezier(.5,0,.2,1),opacity .2s .65s}
+.kutu.bir .tam{opacity:1;transition:opacity .2s .6s}
+.dugme{font:700 17px Rubik,sans-serif;border:0;background:var(--altin);color:#2a1408;padding:14px 22px;min-height:50px;cursor:pointer;margin-top:22px}
+.dugme:hover{background:#ffd87c}
+.kazan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.liste{display:flex;flex-wrap:wrap;gap:8px}
+.liste button{font:500 16px Rubik,sans-serif;color:var(--yazi);background:transparent;border:2px solid #5a4a72;padding:10px 14px;min-height:46px;cursor:pointer}
+.liste button:hover{border-color:var(--yazi)}
+.liste [aria-pressed=true]{background:var(--yazi);color:#1a1026;border-color:var(--yazi)}
+.sonuc{border:3px solid #5a4a72;padding:clamp(20px,3vw,34px);background:var(--koyu)}
+.sonuc .t{color:var(--soluk);font-size:18px}
+.sonuc h3{font-size:clamp(44px,5vw,60px);color:var(--b);margin:10px 0 12px}
+.mor{background:#231534}
+.kademe{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:4px;margin:8px 0 14px}
+.kademe i{height:44px;background:#3a2b4c;font:400 22px/44px "Jersey 10",sans-serif;text-align:center;color:var(--soluk);font-style:normal}
+.kademe .o{background:var(--altin);color:#2a1408}
+.pas{margin-top:26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.pas h3{color:var(--altin);margin-bottom:6px}.pas p{color:var(--soluk)}
+.kutular{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
+.kutular img{height:40px;width:auto;image-rendering:pixelated}
+.ara{width:100%;max-width:420px;font:400 18px Rubik,sans-serif;color:var(--yazi);background:var(--gece);border:3px solid var(--cizgi);padding:13px 16px;margin-bottom:26px}
+.ara::placeholder{color:#a294ae}
+.bos{color:var(--soluk);padding:18px 0}
+[hidden]{display:none!important}
 @media(max-width:860px){
  nav a:not(.ad):not(.kal){display:none}
- .giris,.yan,.ejder,.iki,.komut{grid-template-columns:minmax(0,1fr)}
+ .giris,.yan,.iki,.komut{grid-template-columns:minmax(0,1fr)}
  .yan.ters img{order:0}
  .giris video{max-width:300px;margin-inline:auto}
- .boss{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
- .boss figure:last-child{grid-column:1/-1}
- .boss figure:last-child img{aspect-ratio:1/.95;object-position:50% 40%}
- .ejder{gap:30px}
+ .yol,.anahtar,.kazan{grid-template-columns:minmax(0,1fr)}
+ .sec{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px;margin-right:-20px}
+ .sec button{flex:0 0 104px;scroll-snap-align:start}
+ .kale .dort,.pas{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .kademe{grid-template-columns:repeat(13,minmax(0,1fr))}
 }
-@media(max-width:480px){.komut div{grid-template-columns:128px 1fr}h3{font-size:28px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:480px){.kale .dort,.pas{grid-template-columns:minmax(0,1fr)}.kutular img{height:34px}.sayac{font-size:36px;gap:12px}.kutu{height:300px}.komut div{grid-template-columns:128px 1fr}h3{font-size:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.kutu img{transition:none!important}}
 </style>
 </head>
 <body>
 <nav><div class="w">
 <a class="ad" href="#ust"><img src="logo.png" alt="">Keros SMP</a>
-<a class="kal" href="#gir">Nasıl girilir</a><a href="#bosslar">Bosslar</a><a href="#esya">Eşyalar</a><a href="#komut">Komutlar</a>
+<a class="kal" href="#gir">Nasıl girilir</a><a href="#bosslar">Bosslar</a><a href="#kale">Klan savaşı</a><a href="#esya">Eşyalar</a><a href="#pass">Keros Pass</a><a href="#komut">Komutlar</a>
 </div></nav>
 <main>
 <header class="kapak" id="ust"><div class="w">
 <h1>Keros<br>SMP</h1>
-<p>Altı özel boss, bir gizli canavar ve kendi silahlarımız olan Türkçe Minecraft sunucusu.</p>
+<p>Yedi özel boss, klan kalesi ve başka yerde olmayan silahlar. Türkçe Minecraft sunucusu.</p>
 <div class="ip"><code>keros.mcserv.world</code><button type="button" data-kopya>IP'yi kopyala</button></div>
 <p class="bilgi" style="font-size:17px;margin:14px 0 0;max-width:none">Java 26.4.1 · Crackli girebilir · Ücretsiz</p>
 </div></header>
+<div class="serit"><div class="w"><div class="sayac" id="sayac" role="timer" aria-label="Kale savaşına kalan süre"></div><p><b>Sıradaki kale savaşı</b><br>Her cumartesi 20:00, klanını topla: <code>/klan savas</code></p></div></div>
 
 <section id="gir"><div class="w giris">
 <div>
@@ -118,8 +164,8 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 <ol>
 <li><div><b>Sunucuyu ekle</b><span>Minecraft Java 26.4.1'i aç, Çok Oyunculu'ya gir ve <code>keros.mcserv.world</code> adresini ekle.</span></div></li>
 <li><div><b>Kayıt ol</b><span>İlk girişte <code>/kayit</code> ile kendine bir şifre koy. Başka yerde kullandığın şifreyi yazma.</span></div></li>
-<li><div><b>Lobiyi gez</b><span>Kasalar, dükkanlar ve yardımcılar orada. Kaybolursan <code>/spawn</code> yaz.</span></div></li>
-<li><div><b>Evini kur</b><span><code>/sethome ev</code> ile evini kaydet. Altın kürekle iki köşeye tıkla, arazini kimse bozamaz.</span></div></li>
+<li><div><b>Lobiyi gez</b><span>Kasalar, dükkanlar ve yardımcılar orada. Kaybolursan <code>/menu</code> yaz, her şey orada.</span></div></li>
+<li><div><b>Evini kur</b><span><code>/spawn</code> seni dünyaya atar. <code>/sethome ev</code> ile evini kaydet. Altın kürekle iki köşeye tıkla, arazini kimse bozamaz.</span></div></li>
 </ol>
 <p class="not">Kimse yokken sunucu uyur. İlk giren olursan açılması bir dakika kadar sürebilir, tekrar dene.</p>
 </div>
@@ -127,23 +173,29 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 </div></section>
 
 <section class="koyu" id="bosslar"><div class="w">
-<div class="ust"><h2>Önüne altı boss koyduk</h2><p>Hepsi bu sunucu için yapıldı. Kendi arenaları, kendi saldırıları ve kendi ödülleri var. <code>/boss</code> yaz ve seç.</p></div>
-<div class="boss">
-<figure class="b" style="--b:#6fe0ff"><img src="bekci.webp" alt="Taş zırhlı, çekiçli Zindan Bekçisi" loading="lazy"><figcaption><h3>Zindan Bekçisi</h3><p>Zindanın sonunda bekler.</p></figcaption></figure>
-<figure class="b" style="--b:#f1e6c4"><img src="kemik.webp" alt="Hayalet kılıçlı iskelet kral" loading="lazy"><figcaption><h3>Kemik Kral</h3><p>Hayalet kılıçlı iskelet. Ruh Tırpanı düşürür.</p></figcaption></figure>
-<figure class="b" style="--b:#c58bff"><img src="orumcek.webp" alt="Mor kristal sırtlı dev örümcek" loading="lazy"><figcaption><h3>Örümcek Ana</h3><p>Kristal sırtlı dev örümcek. Gölge Hançeri düşürür.</p></figcaption></figure>
-<figure class="b" style="--b:#ff9a4a"><img src="kul.webp" alt="Lavdan yapılmış, ateş baltalı dev" loading="lazy"><figcaption><h3>Kül Devi</h3><p>Lavdan bir dev. Ejder Nefesi düşürür.</p></figcaption></figure>
-<figure class="b" style="--b:#9adcff"><img src="buz.webp" alt="Buz kanatlı, asalı kraliçe" loading="lazy"><figcaption><h3>Buz Kraliçesi</h3><p>Buz kanatlı, asalı. Buz Kıran düşürür.</p></figcaption></figure>
+<div class="ust"><h2>Yedi boss, tek yol</h2><p>Altısı sırayla açılır: birini yen, sıradaki gelir. Yedincisi zindanın sonunda bekler. Son vuruşu yapınca o bossa özel sahne oynar.</p></div>
+<div class="yol" id="yol" style="--b:#9adcff">
+<img class="buyuk" src="buz.webp" alt="Buz Kraliçesi">
+<div aria-live="polite"><p class="sira">1. boss</p><h3>Buz Kraliçesi</h3><p class="soz">Buz kanatlı, asalı. Yukarıdan buz yağdırır, vurunca seni yavaşlatır.</p>
+<dl><div><dt>En tehlikeli hareketi</dt><dd>Gökten Çakılma</dd></div><div><dt>Düşürebileceği silah</dt><dd>Buz Kıran</dd></div></dl></div>
 </div>
-<div class="ejder">
-<figure class="b" style="--b:#ff6a5a"><img src="ejderha.webp" alt="Kırmızı kanatlı kara Kıyamet Ejderhası" loading="lazy"><figcaption><h3>Kıyamet Ejderhası</h3><p>Son boss. Tek başına gelme, arkadaşını çağır.</p></figcaption></figure>
-<figure class="b" style="--b:#c79bff"><img src="canavar.webp" alt="Dallı boynuzlu, kafatası yüzlü kara gölge canavar" loading="lazy"><figcaption><h3>???</h3><p>Seni izliyor. Nasıl bulunacağını söylemeyiz.</p></figcaption></figure>
+<div class="sec" id="sec"></div>
+</div></section>
+
+<section class="kale" id="kale"><div class="w">
+<div class="ust"><h2>Kaleyi al, tacı tak</h2><p>Klanını kur, cumartesi 20:00'de kaleye gir. Çatıdaki altın tahtı en uzun tutan klan bir hafta kalenin sahibi olur.</p></div>
+<img src="kale.webp" alt="Dört kuleli taş kale, ortasında kırmızı çatılı altın taht" loading="lazy">
+<div class="dort">
+<div><h3>Eşya kaybı yok</h3><p>İndirilirsen kapıdan tekrar girersin.</p></div>
+<div><h3>Taht puanı</h3><p>Tahtta tek klan varken her saniye 1 puan, rakibi indirmek 3 puan.</p></div>
+<div><h3>Günlük gelir</h3><p>Kale sizinse her üye her gün para alır, adının yanında taç çıkar.</p></div>
+<div><h3>Klan hayatı</h3><p>Ortak banka, klan üssü, klan sohbeti ve haftalık sıralama.</p></div>
 </div>
 </div></section>
 
 <section class="tas" id="esya"><div class="w yan">
 <img src="silahlar.webp" alt="Keros SMP'nin özel silahları" loading="lazy">
-<div><div class="ust"><h2>Silahların gücü var</h2><p>Sağ tıkla, özel güç çalışsın. Demircide +10'a kadar yükselt.</p></div>
+<div><div class="ust"><h2>Silahların gücü var</h2><p>Sağ tıkla, özel güç çalışsın. Her vuruşta farklı animasyon gelir, beşincisi en büyüğü. Demircide +10'a kadar yükselt.</p></div>
 <dl>
 <div style="--b:#ff9a4a"><dt>Ejder Nefesi</dt><dd>Önüne alev püskürtür</dd></div>
 <div style="--b:#9adcff"><dt>Buz Kıran</dt><dd>Çevrendekileri dondurur</dd></div>
@@ -172,34 +224,71 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 <img src="sandiklar.webp" alt="Beş kasa modeli" loading="lazy">
 </div></section>
 
+<section><div class="w anahtar">
+<div class="kutu" id="kutu" aria-hidden="true"><img class="p0" src="parca0.png" alt=""><img class="p1" src="parca1.png" alt=""><img class="p2" src="parca2.png" alt=""><img class="p3" src="parca3.png" alt=""><img class="tam" src="anahtar.png" alt=""></div>
+<div><div class="ust" style="margin-bottom:0"><h2>Dört parça, bir anahtar</h2><p>Bosslar zindan anahtarını parça parça düşürür: üst, orta, sol, sağ. Hangisinin düşeceği şansına. Fazlasını arkadaşınla takas et.</p></div><button class="dugme" type="button" id="birles">Birleştir</button></div>
+</div></section>
+
+<section class="mor"><div class="w">
+<div class="ust"><h2>İki kitap, yeni büyü</h2><p><code>/buyu</code> yaz, iki büyülü kitabı kazana koy. Bir büyü seç, tarifini gör.</p></div>
+<div class="kazan"><div class="liste" id="liste"></div><div class="sonuc" id="sonuc" aria-live="polite" style="--b:#ff9a4a"><p class="t">Koruma 3 + Ateş Koruması 3</p><h3>Kor Zırhı</h3><p>Her parça ateş hasarını azaltır. Dört parçada ateş ve lav işlemez.</p></div></div>
+</div></section>
+
+<section class="koyu" id="pass"><div class="w">
+<div class="ust"><h2>Keros Pass, ücretsiz</h2><p>Görev yaptıkça ilerler. Her ay yeni sezon gelir, herkes sıfırdan başlar.</p></div>
+<div class="kademe" id="kademe" aria-hidden="true"></div>
+<div class="pas"><div><h3>10. kademe</h3><p>Minik Bekçi: yanında uçan, sana güç veren küçük boss.</p></div><div><h3>20. kademe</h3><p>Yıldız İzi: yürüdüğün yerde yıldız bırakırsın.</p></div><div><h3>25. kademe</h3><p>Büyük ödül: özel silah, 2 Efsane anahtarı, Minik Karanlık ve üstünde adın yazan Sezon Tacı.</p></div></div>
+<div style="margin-top:56px"><h3>Rütbeni herkes görsün</h3><p style="color:var(--soluk);margin-top:8px">Rütben sohbette ve kafanın üstünde yazar. Görevleri bitir, yüksel, daha iyi kit al.</p><div class="kutular"><img src="rutbe4.png" alt="Tahta rütbesi"><img src="rutbe5.png" alt="Gümüş rütbesi"><img src="rutbe6.png" alt="Gizemli rütbesi"><img src="rutbe7.png" alt="Efsanevi rütbesi"></div></div>
+</div></section>
+
 <section><div class="w">
-<div class="ust"><h2>Boss dışında ne var?</h2></div>
+<div class="ust"><h2>Savaşmadığın gün</h2></div>
 <div class="iki">
-<div><h3>Düello</h3><p>Arkadaşına meydan oku. Eşyaların saklanır, maç bitince geri gelir.</p></div>
-<div><h3>Zindan</h3><p>Odaları temizle, sondaki Bekçi'yi yen, kasa anahtarını kap.</p></div>
-<div><h3>Market ve müzayede</h3><p>Topladığını sat, para kazan, başkalarının eşyasını al.</p></div>
-<div><h3>Günlük görevler</h3><p>Her gün yeni görev, para ve anahtar.</p></div>
+<div><h3>Meslekler</h3><p>Madenci, çiftçi, oduncu, avcı, balıkçı. İşini yap, para kazan.</p></div>
+<div><h3>Market ve takas</h3><p>Topladığını sat. Takasta iki taraf onaylamadan eşya el değiştirmez.</p></div>
+<div><h3>Düello ve Tepenin Kralı</h3><p>Bire bir kapış ya da altın tepeyi tut. İkisinde de eşyan kaybolmaz.</p></div>
+<div><h3>Kelle ödülü</h3><p>Birinin başına para koy, onu avlayan ödülü alsın.</p></div>
 <div><h3>Arazi koruma</h3><p>Evini ve sandıklarını sen izin vermeden kimse açamaz.</p></div>
 <div><h3>Sesli sohbet</h3><p>Simple Voice Chat modu varsa yanındakiyle konuşursun. Mod şart değil.</p></div>
 </div>
-<div style="margin-top:40px"><h3 style="margin-bottom:6px">Rütbeler</h3><p style="color:var(--soluk);margin-bottom:12px">Her rütbenin kendi kiti var. Görevleri bitir, rütbe atla, daha iyi eşya al.</p><div class="rutbe"><span style="color:#d6a56c">Tahta</span><span style="color:#d5dbe6">Gümüş</span><span style="color:#c58bff">Gizemli</span><span style="color:#ffc84a">Efsanevi</span></div></div>
 </div></section>
 
 <section class="koyu" id="komut"><div class="w">
-<div class="ust"><h2>Bunları bil, yeter</h2></div>
-<dl class="komut">
-<div><dt>/yardim</dt><dd>Bütün komutlar</dd></div>
-<div><dt>/spawn</dt><dd>Lobiye dön</dd></div>
+<div class="ust"><h2>Bir komut yeter: /menu</h2><p>Kalanını ezberleme, buradan ara.</p></div>
+<input class="ara" id="ara" type="search" placeholder="Ara: ev, boss, para..." aria-label="Komut ara">
+<dl class="komut" id="komutlar">
+<div><dt>/menu</dt><dd>Her şey tek pencerede</dd></div>
+<div><dt>/yardim</dt><dd>Bütün komutların listesi</dd></div>
+<div><dt>/lobi</dt><dd>Lobiye dön</dd></div>
+<div><dt>/spawn</dt><dd>Dünyada rastgele bir yere git</dd></div>
 <div><dt>/sethome ev</dt><dd>Evini kaydet</dd></div>
 <div><dt>/home ev</dt><dd>Evine ışınlan</dd></div>
-<div><dt>/boss</dt><dd>Boss seç</dd></div>
-<div><dt>/duello</dt><dd>Rakip seç</dd></div>
-<div><dt>/gorev</dt><dd>Görevlerin ve rütben</dd></div>
-<div><dt>/ayarlar</dt><dd>Gece görüşü ve diğer ayarlar</dd></div>
-<div><dt>/kit</dt><dd>Rütbene göre eşya al</dd></div>
-<div><dt>/oy</dt><dd>Oy ver, 1000 para ve anahtar al</dd></div>
 <div><dt>/tpa isim</dt><dd>Arkadaşına ışınlan</dd></div>
+<div><dt>/boss</dt><dd>Boss seç ve savaş</dd></div>
+<div><dt>/zindan</dt><dd>Zindana gir</dd></div>
+<div><dt>/duello isim</dt><dd>Bire bir kapış</dd></div>
+<div><dt>/tepe</dt><dd>Tepenin Kralı</dd></div>
+<div><dt>/klan</dt><dd>Klanını kur, yönet</dd></div>
+<div><dt>/klan savas</dt><dd>Kale savaşına katıl</dd></div>
+<div><dt>/pass</dt><dd>Keros Pass görev ve ödülleri</dd></div>
+<div><dt>/gorev</dt><dd>Rütbe görevlerin</dd></div>
+<div><dt>/gunluk</dt><dd>Günlük görevler</dd></div>
+<div><dt>/meslek</dt><dd>Meslek seviyelerin</dd></div>
+<div><dt>/buyu</dt><dd>Büyü kazanı</dd></div>
+<div><dt>/yukselt</dt><dd>Silahını güçlendir</dd></div>
+<div><dt>/takas isim</dt><dd>Güvenli takas</dd></div>
+<div><dt>/market</dt><dd>Eşya al</dd></div>
+<div><dt>/kelle isim para</dt><dd>Başına ödül koy</dd></div>
+<div><dt>/kit</dt><dd>Rütbene göre eşya</dd></div>
+<div><dt>/evcil</dt><dd>Minik bossunu çağır</dd></div>
+<div><dt>/kozmetik</dt><dd>İz, efekt, isim rengi</dd></div>
+<div><dt>/sit</dt><dd>Otur</dd></div>
+<div><dt>/lay</dt><dd>Yat</dd></div>
+<div><dt>/ayarlar</dt><dd>Gece görüşü ve ayarlar</dd></div>
+<div><dt>/davet</dt><dd>Arkadaşını getir, ödül al</dd></div>
+<div><dt>/oy</dt><dd>Oy ver, para ve anahtar al</dd></div>
 </dl>
+<p class="bos" id="bos" hidden>Böyle bir komut yok. Oyunda <code>/yardim</code> yaz.</p>
 </div></section>
 
 <section class="son"><div class="w">
@@ -211,6 +300,27 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 </main>
 <footer><div class="w">Keros SMP bir oyuncu sunucusudur. Mojang veya Microsoft ile bağlantısı yoktur.</div></footer>
 <script>
+var B=[
+{r:'buz',a:'Buz Kraliçesi',n:'1. boss',c:'#9adcff',s:'Buz kanatlı, asalı. Yukarıdan buz yağdırır, vurunca seni yavaşlatır.',h:'Gökten Çakılma',o:'Buz Kıran'},
+{r:'orumcek',a:'Örümcek Ana',n:'2. boss',c:'#c58bff',s:'Kristal sırtlı dev örümcek. Zehirler, üstüne atlar.',h:'Dev Zıplama',o:'Gölge Hançeri'},
+{r:'kemik',a:'Kemik Kral',n:'3. boss',c:'#f1e6c4',s:'Hayalet kılıçlı iskelet kral. Dönerek biçer, ruh yağdırır.',h:'Gökten Saplama',o:'Ruh Tırpanı'},
+{r:'kul',a:'Kül Devi',n:'4. boss',c:'#ff9a4a',s:'Lavdan bir dev. Kükreyince gökten lav düşer.',h:'Meteor Zıplaması',o:'Ejder Nefesi'},
+{r:'ejderha',a:'Kıyamet Ejderhası',n:'5. boss',c:'#ff6a5a',s:'Uçar, ateş püskürtür. Tek başına gelme, arkadaşını çağır.',h:'Kıyamet Nefesi',o:'Rastgele özel silah'},
+{r:'canavar',a:'Karanlık',n:'6. ve son boss',c:'#c79bff',s:'Gölgeye karışır, arkandan çıkar. Ekranın kararırsa hemen dön ve kaç.',h:'Arkadan çıkış',o:'Karanlık Sandığı'},
+{r:'bekci',a:'Zindan Bekçisi',n:'Zindanın sonunda',c:'#6fe0ff',s:'Taş zırhlı, dev çekiçli. Ona ulaşmak için dört odayı temizlemen lazım.',h:'Deprem Adımları',o:'2 anahtar parçası'}];
+var yol=document.getElementById('yol'),sec=document.getElementById('sec');
+B.forEach(function(b,i){var d=document.createElement('button');d.type='button';d.setAttribute('aria-pressed',i===0);d.innerHTML='<img src="'+b.r+'.webp" alt="" loading="lazy">'+b.a;
+ d.onclick=function(){yol.style.setProperty('--b',b.c);var g=yol.querySelector('.buyuk');g.src=b.r+'.webp';g.alt=b.a;yol.querySelector('.sira').textContent=b.n;yol.querySelector('h3').textContent=b.a;yol.querySelector('.soz').textContent=b.s;var q=yol.querySelectorAll('dd');q[0].textContent=b.h;q[1].textContent=b.o;yol.querySelectorAll('dt')[1].textContent=i<4?'Düşürebileceği silah':'Ödülü';
+  sec.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===d)})};sec.appendChild(d)});
+var M=[['Kor Zırhı','Koruma 3 + Ateş Koruması 3','Her parça ateş hasarını azaltır. Dört parçada ateş ve lav işlemez.','#ff9a4a'],['Kale','Koruma 3 + Patlama Koruması 3','Patlamadan daha az hasar alırsın.','#cfd6e2'],['Ok Savar','Koruma 3 + Mermi Koruması 3','Her parça %10 şansla gelen oku yok eder.','#9adcff'],['Cehennem Vuruşu','Keskinlik 3 + Alev Çehresi 1','Vurunca yakar, bazen alev patlar.','#ff6a5a'],['Kan Emici','Keskinlik 3 + Yağma 2','Vurduğun hasarın bir kısmı sana can olur.','#ff7f8f'],['Fırtına','Keskinlik 3 + Savurma 1','Bazen yıldırım çakar, hedefi havaya atar.','#ffe66a'],['Kuyruklu Yıldız','Güç 3 + Alev 1','Okun düştüğü yerde patlar.','#e7a6ff'],['Damar Kırıcı','Verimlilik 3 + Servet 2','Bir cevher kır, bütün damar gelsin.','#7fe8a0'],['Mıknatıs','Verimlilik 3 + İpeksi Dokunuş','Kırdığın blok direkt çantana girer.','#8fb0ff'],['Rüzgar Adımı','Tüy Düşüşü 3 + Su Yürüyüşü 2','Hep hızlı koşarsın, düşünce hasar almazsın.','#f3ebf5']];
+var li=document.getElementById('liste'),so=document.getElementById('sonuc');
+M.forEach(function(m,i){var d=document.createElement('button');d.type='button';d.textContent=m[0];d.setAttribute('aria-pressed',i===0);d.onclick=function(){so.style.setProperty('--b',m[3]);so.children[0].textContent=m[1];so.children[1].textContent=m[0];so.children[2].textContent=m[2];li.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===d)})};li.appendChild(d)});
+var kd=document.getElementById('kademe');for(var i=1;i<=25;i++){var e=document.createElement('i');e.textContent=i;if(i%5===0)e.className='o';kd.appendChild(e)}
+var ku=document.getElementById('kutu'),bi=document.getElementById('birles');bi.onclick=function(){bi.textContent=ku.classList.toggle('bir')?'Tekrar dağıt':'Birleştir'};
+var ar=document.getElementById('ara'),tr=function(x){return x.toLocaleLowerCase('tr')};ar.oninput=function(){var q=tr(ar.value.trim()),n=0;document.querySelectorAll('#komutlar>div').forEach(function(d){var v=tr(d.textContent).indexOf(q)>=0;d.hidden=!v;if(v)n++});document.getElementById('bos').hidden=n>0};
+function say(){var s=new Date(),t=new Date(s.getTime()+108e5),g=(6-t.getUTCDay()+7)%7,h=Date.UTC(t.getUTCFullYear(),t.getUTCMonth(),t.getUTCDate()+g,17,0,0);if(h<=s.getTime()-48e4)h+=6048e5;var k=h-s.getTime(),el=document.getElementById('sayac');if(k<=0){el.textContent='Savaş şu an sürüyor!';return}
+ k=Math.floor(k/1000);var p=[[Math.floor(k/86400),'gün'],[Math.floor(k%86400/3600),'saat'],[Math.floor(k%3600/60),'dk'],[k%60,'sn']];if(!p[0][0])p.shift();el.innerHTML=p.map(function(x){return '<span>'+x[0]+'<small>'+x[1]+'</small></span>'}).join('')}
+say();setInterval(say,1000);
 document.querySelectorAll('[data-kopya]').forEach(function(b){
   b.addEventListener('click',async function(){
     var ip='keros.mcserv.world',ok=false;
