@@ -73,11 +73,12 @@ dd{margin:0;color:#d2c8da}
 .lobi .genis{width:100%;aspect-ratio:1600/770;object-fit:cover}
 .adalar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:28px}
 .adalar img{width:100%;aspect-ratio:800/512;object-fit:cover}
-.modlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.modlar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
 .modlar>div{border-top:6px solid var(--b);background:rgba(0,0,0,.28);padding:22px}
 .modlar h3{margin:0 0 8px;color:var(--b)}
 .modlar p{color:#cfc0dc;margin:0 0 14px}
-@media(max-width:760px){.modlar{grid-template-columns:1fr}}
+@media(max-width:1000px){.modlar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.modlar{grid-template-columns:1fr}}
 .adalar h3{margin:14px 0 6px;color:var(--b)}
 .adalar p{color:#cfc0dc}
 .mafya{background:#2b1013}
@@ -148,6 +149,10 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 .kademe{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:4px;margin:8px 0 14px}
 .kademe i{height:44px;background:#3a2b4c;font:400 22px/44px "Jersey 10",sans-serif;text-align:center;color:var(--soluk);font-style:normal}
 .kademe .o{background:var(--altin);color:#2a1408}
+.arti{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:32px;border:3px solid var(--altin);background:rgba(0,0,0,.28)}
+.arti .etk{color:var(--altin);font-weight:700;margin:0 0 6px}.arti h3{font-size:52px;margin:0 0 12px}.arti small{font-size:22px;color:var(--soluk)}.arti p{color:var(--soluk)}.arti .dugme{display:inline-block;margin-top:18px}.arti [hidden]{display:none}.arti .yakin{margin-top:16px;color:#fff}
+.arti ul{list-style:none;margin:0;padding:0;display:grid;gap:18px;align-content:center}.arti li{color:var(--soluk)}.arti b{display:block;color:#fff;font-size:19px}
+@media(max-width:760px){.arti{grid-template-columns:1fr;padding:22px}.arti h3{font-size:42px}}
 .pas{margin-top:26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .pas h3{color:var(--altin);margin-bottom:6px}.pas p{color:var(--soluk)}
 .kutular{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
@@ -202,9 +207,10 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 </div></section>
 
 <section class="lobi" id="modlar"><div class="w">
-<div class="ust"><h2>Üç oyun, tek lobi</h2><p>Girince menü açılır, birini seçersin. Çantan her oyunda ayrı, biri diğerine karışmaz. Değiştirmek için <code>/mod</code> yaz.</p></div>
+<div class="ust"><h2>Dört oyun, tek lobi</h2><p>Girince menü açılır, birini seçersin. Çantan her oyunda ayrı, biri diğerine karışmaz. Değiştirmek için <code>/mod</code> yaz.</p></div>
 <div class="modlar">
-<div style="--b:#8ee06f"><h3>Survival SMP</h3><p>Claim, market, klan, yedi boss ve zindan. Kaldığın yerden devam edersin.</p><code>/lobi cik</code></div>
+<div style="--b:#8ee06f"><h3>Survival</h3><p>Claim, klan, yedi boss, zindan. Özel silahlar ve zırhlar sadece burada.</p><code>/lobi cik</code></div>
+<div style="--b:#ffce4a"><h3>SMP</h3><p>Ayrı dünya, ayrı para. Özel silah ve claim yok. Eşyanı sat, zengin ol, savaş.</p><code>/rtp /sat /ah</code></div>
 <div style="--b:#8fd8ff"><h3>SkyBlock</h3><p>Gökyüzünde kendi adan. Küçük başla, 16 görevi yap, adanı büyüt, arkadaşını davet et.</p><code>/ada</code></div>
 <div style="--b:#ff8f86"><h3>BedWars</h3><p>Dört takım. Yatağını koru, rakibinkini kır, son kalan takım ol. 2-16 kişi.</p><code>/bedwars</code></div>
 </div>
@@ -329,6 +335,8 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 <div class="ust"><h2>Keros Pass, ücretsiz</h2><p>Görev yaptıkça ilerler. Her ay yeni sezon gelir, herkes sıfırdan başlar.</p></div>
 <div class="kademe" id="kademe" aria-hidden="true"></div>
 <div class="pas"><div><h3>10. kademe</h3><p>Minik Bekçi: yanında uçan, sana güç veren küçük boss.</p></div><div><h3>20. kademe</h3><p>Yıldız İzi: yürüdüğün yerde yıldız bırakırsın.</p></div><div><h3>25. kademe</h3><p>Büyük ödül: 1 Karanlık ve 2 Efsane anahtarı, 50.000 $, Minik Karanlık ve üstünde adın yazan Sezon Tacı.</p></div></div>
+<div class="arti" id="arti"><div><p class="etk">Keros Pass+</p><h3>99 TL <small>bir kez al, hep senin</small></h3><p>Sadece görünüş verir, güç vermez. Ücretsiz pass'in bütün ödülleri herkese açık kalır.</p><a class="dugme" id="satin" hidden rel="noopener" target="_blank">Satın al</a><p class="yakin" id="yakin">Satış yakında açılıyor</p></div><ul><li><b>Turkuaz isim ve sarı yıldız</b>Sohbette ve kafanın üstünde</li><li><b>Kiraz İzi ve Altın Işıltı İzi</b>Yürüdüğün yerde kalır</li><li><b>Minik Uşak</b>Omzunda uçan özel evcil hayvan</li></ul></div>
+<script>/* Odeme sayfasinin adresi buraya yazilinca Satin al dugmesi acilir */var ODEME="";if(/^https:\/\//.test(ODEME)){var b=document.getElementById("satin");b.href=ODEME;b.hidden=false;document.getElementById("yakin").textContent="Ödeme sayfasında oyundaki adını yaz. 18 yaşından küçüksen ailene sor."}</script>
 <div style="margin-top:56px"><h3>Rütbeni herkes görsün</h3><p style="color:var(--soluk);margin-top:8px">Rütben sohbette ve kafanın üstünde yazar. Görevleri bitir, yüksel, daha iyi kit al.</p><div class="kutular"><img src="rutbe4.png" alt="Tahta rütbesi"><img src="rutbe5.png" alt="Gümüş rütbesi"><img src="rutbe6.png" alt="Gizemli rütbesi"><img src="rutbe7.png" alt="Efsanevi rütbesi"></div></div>
 </div></section>
 
