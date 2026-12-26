@@ -73,6 +73,11 @@ dd{margin:0;color:#d2c8da}
 .lobi .genis{width:100%;aspect-ratio:1600/770;object-fit:cover}
 .adalar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:28px}
 .adalar img{width:100%;aspect-ratio:800/512;object-fit:cover}
+.modlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.modlar>div{border-top:6px solid var(--b);background:rgba(0,0,0,.28);padding:22px}
+.modlar h3{margin:0 0 8px;color:var(--b)}
+.modlar p{color:#cfc0dc;margin:0 0 14px}
+@media(max-width:760px){.modlar{grid-template-columns:1fr}}
 .adalar h3{margin:14px 0 6px;color:var(--b)}
 .adalar p{color:#cfc0dc}
 .mafya{background:#2b1013}
@@ -196,6 +201,15 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 <video controls playsinline preload="none" poster="tanitim.jpg" src="tanitim.mp4" aria-label="Keros SMP tanıtım videosu, Türkçe seslendirmeli"></video>
 </div></section>
 
+<section class="lobi" id="modlar"><div class="w">
+<div class="ust"><h2>Üç oyun, tek lobi</h2><p>Girince menü açılır, birini seçersin. Çantan her oyunda ayrı, biri diğerine karışmaz. Değiştirmek için <code>/mod</code> yaz.</p></div>
+<div class="modlar">
+<div style="--b:#8ee06f"><h3>Survival SMP</h3><p>Claim, market, klan, yedi boss ve zindan. Kaldığın yerden devam edersin.</p><code>/lobi cik</code></div>
+<div style="--b:#8fd8ff"><h3>SkyBlock</h3><p>Gökyüzünde kendi adan. Küçük başla, 16 görevi yap, adanı büyüt, arkadaşını davet et.</p><code>/ada</code></div>
+<div style="--b:#ff8f86"><h3>BedWars</h3><p>Dört takım. Yatağını koru, rakibinkini kır, son kalan takım ol. 2-16 kişi.</p><code>/bedwars</code></div>
+</div>
+</div></section>
+
 <section class="lobi" id="lobi"><div class="w">
 <div class="ust"><h2>Lobinin dört adası var</h2><p>Girince ve ölünce burada doğarsın. Mavi taşa bas, adaya ışınlan.</p></div>
 <img class="genis" src="lobi.webp" alt="Pembe ağaçlı lobi: altın dünya kapısı, ortada dev kılıç, çevresinde kasa kubbeleri" loading="lazy">
@@ -208,7 +222,7 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 </div></section>
 
 <section class="lobi koyu" id="oyunlar"><div class="w">
-<div class="ust"><h2>Hangi oyuna giriyoruz?</h2><p><code>/oyun</code> yaz ve seç. Eşyan kaybolmaz, kazanan para ve anahtar alır.</p></div>
+<div class="ust"><h2>Eğlence oyunları</h2><p><code>/oyun</code> yaz ve seç. Eşyan kaybolmaz, kazanan para ve anahtar alır.</p></div>
 <div class="adalar">
 <div style="--b:#ffc84a"><img src="oyun-soygun.webp" alt="Banka binası ve kaçış minibüsü" loading="lazy"><h3>Hırsız Var</h3><p>Kartı bul, lazerlerden geç, şifreyi gir ve parayla kaç. 1-4 kişi.</p></div>
 <div style="--b:#d49bff"><img src="oyun-kosk.webp" alt="Karanlık bahçede perili köşk" loading="lazy"><h3>Perili Köşk</h3><p>İpuçlarını çöz. Hayalet duvardan geçer, eğilirsen seni göremez. 1-4 kişi.</p></div>
