@@ -118,6 +118,13 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 .sonuc .t{color:var(--soluk);font-size:18px}
 .sonuc h3{font-size:clamp(44px,5vw,60px);color:var(--b);margin:10px 0 12px}
 .mor{background:#231534}
+.usta{background:#2b203a}
+.usta .on{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;margin-top:26px}
+.usta .on img{width:100%;height:auto}
+.usta h3{font-size:clamp(48px,6vw,72px);color:var(--b);margin-bottom:14px}
+.usta .alt{margin-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.usta .alt h4{margin:0 0 6px;font:400 30px/1 "Jersey 10",sans-serif;color:var(--altin)}
+.usta .alt p{color:#cdc0d8}
 .kademe{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:4px;margin:8px 0 14px}
 .kademe i{height:44px;background:#3a2b4c;font:400 22px/44px "Jersey 10",sans-serif;text-align:center;color:var(--soluk);font-style:normal}
 .kademe .o{background:var(--altin);color:#2a1408}
@@ -134,7 +141,7 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
  .giris,.yan,.iki,.komut{grid-template-columns:minmax(0,1fr)}
  .yan.ters img{order:0}
  .giris video{max-width:300px;margin-inline:auto}
- .yol,.anahtar,.kazan{grid-template-columns:minmax(0,1fr)}
+ .yol,.anahtar,.kazan,.usta .on,.usta .alt{grid-template-columns:minmax(0,1fr)}
  .sec{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px;margin-right:-20px}
  .sec button{flex:0 0 104px;scroll-snap-align:start}
  .kale .dort,.pas{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -147,7 +154,7 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 <body>
 <nav><div class="w">
 <a class="ad" href="#ust"><img src="logo.png" alt="">Keros SMP</a>
-<a class="kal" href="#gir">Nasıl girilir</a><a href="#bosslar">Bosslar</a><a href="#kale">Klan savaşı</a><a href="#esya">Eşyalar</a><a href="#pass">Keros Pass</a><a href="#komut">Komutlar</a>
+<a class="kal" href="#gir">Nasıl girilir</a><a href="#bosslar">Bosslar</a><a href="#kale">Klan savaşı</a><a href="#esya">Silahlar</a><a href="#usta">Aletler</a><a href="#pass">Keros Pass</a><a href="#komut">Komutlar</a>
 </div></nav>
 <main>
 <header class="kapak" id="ust"><div class="w">
@@ -164,6 +171,7 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 <ol>
 <li><div><b>Sunucuyu ekle</b><span>Minecraft Java 26.4.1'i aç, Çok Oyunculu'ya gir ve <code>keros.mcserv.world</code> adresini ekle.</span></div></li>
 <li><div><b>Kayıt ol</b><span>İlk girişte <code>/kayit</code> ile kendine bir şifre koy. Başka yerde kullandığın şifreyi yazma.</span></div></li>
+<li><div><b>Hediyeni al</b><span>Yeni oyunculara demir zırh ve aletler, yemek, 1.500 $ ve 2 Sıradan anahtar.</span></div></li>
 <li><div><b>Lobiyi gez</b><span>Kasalar, dükkanlar ve yardımcılar orada. Kaybolursan <code>/menu</code> yaz, her şey orada.</span></div></li>
 <li><div><b>Evini kur</b><span><code>/spawn</code> seni dünyaya atar. <code>/sethome ev</code> ile evini kaydet. Altın kürekle iki köşeye tıkla, arazini kimse bozamaz.</span></div></li>
 </ol>
@@ -173,11 +181,11 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 </div></section>
 
 <section class="koyu" id="bosslar"><div class="w">
-<div class="ust"><h2>Yedi boss, tek yol</h2><p>Altısı sırayla açılır: birini yen, sıradaki gelir. Yedincisi zindanın sonunda bekler. Son vuruşu yapınca o bossa özel sahne oynar.</p></div>
+<div class="ust"><h2>Yedi boss, tek yol</h2><p>Altısı sırayla açılır: birini yen, sıradaki gelir. Yedincisi zindanın sonunda bekler. Canı azaldıkça daha güçlü yardımcılar çağırır. Son vuruşu yapınca o bossa özel sahne oynar.</p></div>
 <div class="yol" id="yol" style="--b:#9adcff">
 <img class="buyuk" src="buz.webp" alt="Buz Kraliçesi">
-<div aria-live="polite"><p class="sira">1. boss</p><h3>Buz Kraliçesi</h3><p class="soz">Buz kanatlı, asalı. Yukarıdan buz yağdırır, vurunca seni yavaşlatır.</p>
-<dl><div><dt>En tehlikeli hareketi</dt><dd>Gökten Çakılma</dd></div><div><dt>Düşürebileceği silah</dt><dd>Buz Kıran</dd></div></dl></div>
+<div aria-live="polite"><p class="sira">1. boss</p><h3>Buz Kraliçesi</h3><p class="soz">Buz kanatlı, asalı. Yeri dondurur, içinde kalırsan 3 saniye donarsın.</p>
+<dl><div><dt>En tehlikeli hareketi</dt><dd>Buzul Alanı</dd></div><div><dt>Düşürebileceği silah</dt><dd>Buz Kıran</dd></div></dl></div>
 </div>
 <div class="sec" id="sec"></div>
 </div></section>
@@ -217,6 +225,14 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 <div style="--b:#c58bff"><dt>Gölge</dt><dd>Çok hızlı koşarsın</dd></div>
 <div style="--b:#5fd39c"><dt>Fırtına</dt><dd>Okların %25 daha güçlü</dd></div>
 </dl></div>
+</div></section>
+
+<section class="usta" id="usta"><div class="w">
+<div class="ust"><h2>Kazman bile özel</h2><p>Her takımın kazması, küreği, baltası, çapası, kalkanı ve kanadı var. <code>/alet</code> yaz, Alet Ustası'na yaptır. Bir takım seç:</p></div>
+<div class="liste" id="takimlar"></div>
+<div class="on" id="takim" style="--b:#ffc84a"><img src="takim-keros.webp" width="1100" height="620" alt="Keros elitrası, kalkanı ve dört aleti">
+<div aria-live="polite"><h3>Keros</h3><dl><div><dt>Aletleri</dt><dd>2 kat tecrübe verir</dd></div><div><dt>Kalkanı</dt><dd>Kaldırınca fazladan can kazanırsın</dd></div></dl></div></div>
+<div class="alt"><div><h4>Kazma ve kürek</h4><p>Tek vuruşta 3x3 kazar. Shift'e basarsan tek blok.</p></div><div><h4>Toplu kırma</h4><p>Damar Kırıcı bütün damarı, Orman Kesici bütün ağacı indirir. Keros ve Ejder kazması ile baltasında hazır gelir, diğerlerinde şansına.</p></div><div><h4>Elitra</h4><p>Setin göğüslüğü yerine geçer. Havada uç, Shift ile ileri fırla.</p></div></div>
 </div></section>
 
 <section class="tas"><div class="w kasa">
@@ -275,6 +291,7 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 <div><dt>/gunluk</dt><dd>Günlük görevler</dd></div>
 <div><dt>/meslek</dt><dd>Meslek seviyelerin</dd></div>
 <div><dt>/buyu</dt><dd>Büyü kazanı</dd></div>
+<div><dt>/alet</dt><dd>Özel alet, kalkan ve elitra yaptır</dd></div>
 <div><dt>/yukselt</dt><dd>Silahını güçlendir</dd></div>
 <div><dt>/takas isim</dt><dd>Güvenli takas</dd></div>
 <div><dt>/market</dt><dd>Eşya al</dd></div>
@@ -301,20 +318,23 @@ footer{background:var(--koyu);color:var(--soluk);padding:26px 0;font-size:15px}
 <footer><div class="w">Keros SMP bir oyuncu sunucusudur. Mojang veya Microsoft ile bağlantısı yoktur.</div></footer>
 <script>
 var B=[
-{r:'buz',a:'Buz Kraliçesi',n:'1. boss',c:'#9adcff',s:'Buz kanatlı, asalı. Yukarıdan buz yağdırır, vurunca seni yavaşlatır.',h:'Gökten Çakılma',o:'Buz Kıran'},
-{r:'orumcek',a:'Örümcek Ana',n:'2. boss',c:'#c58bff',s:'Kristal sırtlı dev örümcek. Zehirler, üstüne atlar.',h:'Dev Zıplama',o:'Gölge Hançeri'},
-{r:'kemik',a:'Kemik Kral',n:'3. boss',c:'#f1e6c4',s:'Hayalet kılıçlı iskelet kral. Dönerek biçer, ruh yağdırır.',h:'Gökten Saplama',o:'Ruh Tırpanı'},
-{r:'kul',a:'Kül Devi',n:'4. boss',c:'#ff9a4a',s:'Lavdan bir dev. Kükreyince gökten lav düşer.',h:'Meteor Zıplaması',o:'Ejder Nefesi'},
-{r:'ejderha',a:'Kıyamet Ejderhası',n:'5. boss',c:'#ff6a5a',s:'Uçar, ateş püskürtür. Tek başına gelme, arkadaşını çağır.',h:'Kıyamet Nefesi',o:'Rastgele özel silah'},
-{r:'canavar',a:'Karanlık',n:'6. ve son boss',c:'#c79bff',s:'Gölgeye karışır, arkandan çıkar. Ekranın kararırsa hemen dön ve kaç.',h:'Arkadan çıkış',o:'Karanlık Sandığı'},
-{r:'bekci',a:'Zindan Bekçisi',n:'Zindanın sonunda',c:'#6fe0ff',s:'Taş zırhlı, dev çekiçli. Ona ulaşmak için dört odayı temizlemen lazım.',h:'Deprem Adımları',o:'2 anahtar parçası'}];
+{r:'buz',a:'Buz Kraliçesi',n:'1. boss',c:'#9adcff',s:'Buz kanatlı, asalı. Yeri dondurur, içinde kalırsan 3 saniye donarsın.',h:'Buzul Alanı',o:'Buz Kıran'},
+{r:'orumcek',a:'Örümcek Ana',n:'2. boss',c:'#c58bff',s:'Ağına tutunup havadan sallanır, yukarıdan ağ atar. Yakalanırsan kıpırdayamazsın.',h:'Ağ Salınımı',o:'Gölge Hançeri'},
+{r:'kemik',a:'Kemik Kral',n:'3. boss',c:'#f1e6c4',s:'Hayalet kılıçlı iskelet kral. Yerden kemikler çıkarıp seni kafese kapatır.',h:'Kemik Kafesi',o:'Ruh Tırpanı'},
+{r:'kul',a:'Kül Devi',n:'4. boss',c:'#ff9a4a',s:'Lavdan bir dev. Yeri yarar, çatlaktan lav fışkırır.',h:'Lav Çatlağı',o:'Ejder Nefesi'},
+{r:'ejderha',a:'Kıyamet Ejderhası',n:'5. boss',c:'#ff6a5a',s:'Ateş püskürtür, seni kovalayan hortumlar çıkarır. Tek başına gelme.',h:'Kıyamet Hortumu',o:'Rastgele özel silah'},
+{r:'canavar',a:'Karanlık',n:'6. ve son boss',c:'#c79bff',s:'Gölgeye karışır, arkandan çıkar. Yerden eller uzanırsa hemen kaç.',h:'Karanlığın Elleri',o:'Karanlık Sandığı'},
+{r:'bekci',a:'Zindan Bekçisi',n:'Zindanın sonunda',c:'#6fe0ff',s:'Taş zırhlı, dev çekiçli. Ona ulaşmak için sekiz odayı temizlemen lazım. Zinciriyle seni kendine çeker.',h:'Zincir Çekişi',o:'3 anahtar parçası'}];
 var yol=document.getElementById('yol'),sec=document.getElementById('sec');
 B.forEach(function(b,i){var d=document.createElement('button');d.type='button';d.setAttribute('aria-pressed',i===0);d.innerHTML='<img src="'+b.r+'.webp" alt="" loading="lazy">'+b.a;
  d.onclick=function(){yol.style.setProperty('--b',b.c);var g=yol.querySelector('.buyuk');g.src=b.r+'.webp';g.alt=b.a;yol.querySelector('.sira').textContent=b.n;yol.querySelector('h3').textContent=b.a;yol.querySelector('.soz').textContent=b.s;var q=yol.querySelectorAll('dd');q[0].textContent=b.h;q[1].textContent=b.o;yol.querySelectorAll('dt')[1].textContent=i<4?'Düşürebileceği silah':'Ödülü';
   sec.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===d)})};sec.appendChild(d)});
-var M=[['Kor Zırhı','Koruma 3 + Ateş Koruması 3','Her parça ateş hasarını azaltır. Dört parçada ateş ve lav işlemez.','#ff9a4a'],['Kale','Koruma 3 + Patlama Koruması 3','Patlamadan daha az hasar alırsın.','#cfd6e2'],['Ok Savar','Koruma 3 + Mermi Koruması 3','Her parça %10 şansla gelen oku yok eder.','#9adcff'],['Cehennem Vuruşu','Keskinlik 3 + Alev Çehresi 1','Vurunca yakar, bazen alev patlar.','#ff6a5a'],['Kan Emici','Keskinlik 3 + Yağma 2','Vurduğun hasarın bir kısmı sana can olur.','#ff7f8f'],['Fırtına','Keskinlik 3 + Savurma 1','Bazen yıldırım çakar, hedefi havaya atar.','#ffe66a'],['Kuyruklu Yıldız','Güç 3 + Alev 1','Okun düştüğü yerde patlar.','#e7a6ff'],['Damar Kırıcı','Verimlilik 3 + Servet 2','Bir cevher kır, bütün damar gelsin.','#7fe8a0'],['Mıknatıs','Verimlilik 3 + İpeksi Dokunuş','Kırdığın blok direkt çantana girer.','#8fb0ff'],['Rüzgar Adımı','Tüy Düşüşü 3 + Su Yürüyüşü 2','Hep hızlı koşarsın, düşünce hasar almazsın.','#f3ebf5']];
+var M=[['Kor Zırhı','Koruma 3 + Ateş Koruması 3','Her parça ateş hasarını azaltır. Dört parçada ateş ve lav işlemez.','#ff9a4a'],['Kale','Koruma 3 + Patlama Koruması 3','Patlamadan daha az hasar alırsın.','#cfd6e2'],['Ok Savar','Koruma 3 + Mermi Koruması 3','Her parça %10 şansla gelen oku yok eder.','#9adcff'],['Cehennem Vuruşu','Keskinlik 3 + Alev Çehresi 1','Vurunca yakar, bazen alev patlar.','#ff6a5a'],['Kan Emici','Keskinlik 3 + Yağma 2','Vurduğun hasarın bir kısmı sana can olur.','#ff7f8f'],['Fırtına','Keskinlik 3 + Savurma 1','Bazen yıldırım çakar, hedefi havaya atar.','#ffe66a'],['Kuyruklu Yıldız','Güç 3 + Alev 1','Okun düştüğü yerde patlar.','#e7a6ff'],['Damar Kırıcı','Verimlilik 3 + Servet 2','Bir cevher kır, bütün damar gelsin.','#7fe8a0'],['Orman Kesici','Verimlilik 3 + Kırılmazlık 3','Ağacın altını kes, bütün ağaç insin.','#8bd06a'],['Mıknatıs','Verimlilik 3 + İpeksi Dokunuş','Kırdığın blok direkt çantana girer.','#8fb0ff'],['Rüzgar Adımı','Tüy Düşüşü 3 + Su Yürüyüşü 2','Hep hızlı koşarsın, düşünce hasar almazsın.','#f3ebf5']];
 var li=document.getElementById('liste'),so=document.getElementById('sonuc');
 M.forEach(function(m,i){var d=document.createElement('button');d.type='button';d.textContent=m[0];d.setAttribute('aria-pressed',i===0);d.onclick=function(){so.style.setProperty('--b',m[3]);so.children[0].textContent=m[1];so.children[1].textContent=m[0];so.children[2].textContent=m[2];li.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===d)})};li.appendChild(d)});
+var T=[['keros','Keros','2 kat tecrübe verir','Kaldırınca fazladan can kazanırsın','#ffc84a'],['ejder','Ejder','Çıkanı pişirir: demir, kum, patates','Sana vuran yanar','#ff9a4a'],['buz','Buz','Elindeyken ateş ve lav yakmaz','Sana vuran donar','#9adcff'],['ruh','Ruh','Elindeyken acıkmazsın','Her engellemede can kazanırsın','#7fe8b4'],['gok','Gök','Daha hızlı kazarsın','Sana vurana yıldırım düşer','#e7a6ff'],['golge','Gölge','Karanlıkta görürsün','Sana vuranın gözü kararır','#c58bff'],['firtina','Fırtına','Hızlı koşarsın','Sana vuran geri uçar','#8fdc6a']];
+var tl=document.getElementById('takimlar'),tk=document.getElementById('takim');
+T.forEach(function(t,i){var d=document.createElement('button');d.type='button';d.textContent=t[1];d.setAttribute('aria-pressed',i===0);d.onclick=function(){tk.style.setProperty('--b',t[4]);var g=tk.querySelector('img');g.src='takim-'+t[0]+'.webp';g.alt=t[1]+' elitrası, kalkanı ve dört aleti';tk.querySelector('h3').textContent=t[1];var q=tk.querySelectorAll('dd');q[0].textContent=t[2];q[1].textContent=t[3];tl.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===d)})};tl.appendChild(d)});
 var kd=document.getElementById('kademe');for(var i=1;i<=25;i++){var e=document.createElement('i');e.textContent=i;if(i%5===0)e.className='o';kd.appendChild(e)}
 var ku=document.getElementById('kutu'),bi=document.getElementById('birles');bi.onclick=function(){bi.textContent=ku.classList.toggle('bir')?'Tekrar dağıt':'Birleştir'};
 var ar=document.getElementById('ara'),tr=function(x){return x.toLocaleLowerCase('tr')};ar.oninput=function(){var q=tr(ar.value.trim()),n=0;document.querySelectorAll('#komutlar>div').forEach(function(d){var v=tr(d.textContent).indexOf(q)>=0;d.hidden=!v;if(v)n++});document.getElementById('bos').hidden=n>0};
